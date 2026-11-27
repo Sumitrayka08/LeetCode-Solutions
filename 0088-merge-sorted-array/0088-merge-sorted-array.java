@@ -1,8 +1,8 @@
 class Solution {
     public void merge(int[] A, int m, int[] B, int n) {
-        int idx=m+n-1,i=m-1,j=n-1;
+        int idx=m+n-1, i=m-1, j=n-1;
         while(i>=0 && j>=0){
-            if(A[i]>B[j]){
+            if(A[i]>= B[j]){
                 A[idx]=A[i];
                 idx--;
                 i--;
@@ -17,10 +17,7 @@ class Solution {
             A[idx]=B[j];
             idx--;
             j--;
-
         }
-       
-        
         
     }
 }
