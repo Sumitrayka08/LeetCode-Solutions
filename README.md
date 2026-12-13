@@ -55,6 +55,7 @@ My daily LeetCode solutions in Java.
 | [0189-rotate-array](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0443-string-compression](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0443-string-compression/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -181,4 +182,5 @@ My daily LeetCode solutions in Java.
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0443-string-compression](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0443-string-compression/) | Medium |
 <!---LeetCode Topics End-->
