@@ -113,6 +113,7 @@ My daily LeetCode solutions in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Binary Search
@@ -174,6 +175,7 @@ My daily LeetCode solutions in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -185,4 +187,5 @@ My daily LeetCode solutions in Java.
 | [0151-reverse-words-in-a-string](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0443-string-compression](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/0443-string-compression/) | Medium |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Sumitrayka08/LeetCode-Solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 <!---LeetCode Topics End-->
