@@ -1,25 +1,20 @@
 class Solution {
     public String reverseWords(String s) {
        int n=s.length();
-       StringBuilder ans=new StringBuilder();
-       StringBuilder str=new StringBuilder(s);
-       str.reverse();
+       String ans="";
+       s=new StringBuilder(s).reverse().toString();
        for(int i=0;i<n;i++){
-        if(str.charAt(i)==' '){
-            continue;
-        }
-        StringBuilder word=new StringBuilder();
-        while(i<n && str.charAt(i)!=' '){
-            word.append(str.charAt(i));
+        String word="";
+        while (i < n && s.charAt(i) != ' ') {
+            word+=s.charAt(i);
             i++;
         }
-        word.reverse();
-        if(ans.length()>0){
-            ans.append(" ");
+        word=new StringBuilder(word).reverse().toString();
+        if(word.length()>0){
+            ans+=" "+word;
         }
-        ans.append(word);
+
        }
-       return ans.toString();
-        
+       return ans.trim();
     }
 }
